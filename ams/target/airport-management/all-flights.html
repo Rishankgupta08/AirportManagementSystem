@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Flights - Airport Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar - Matching Home Page -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>✈️ Airport Management System</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="all-flights.html" class="nav-link active">All Flights</a>
+                <a href="bookings.html" class="nav-link" id="myBookingsLink">My Bookings</a>
+                <a href="#" class="nav-link" id="logoutLink">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Browse All Available Flights</h2>
+                <p>Explore our complete flight schedule</p>
+            </div>
+        </section>
+
+        <!-- Search/Filters Section -->
+        <section class="search-section">
+            <div class="container">
+                <div class="card">
+                    <div class="card__body">
+                        <div class="search-form">
+                            <div class="form-group">
+                                <label class="form-label">Filter by Airline</label>
+                                <select id="airlineFilter" class="form-control">
+                                    <option value="">All Airlines</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Sort by</label>
+                                <select id="sortBy" class="form-control">
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="departure">Departure Time</option>
+                                    <option value="duration">Duration</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Filter by Date</label>
+                                <input type="date" id="dateFilter" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <div class="container">
+                <h3 id="flightsCount">Loading flights...</h3>
+                <div id="allFlightsContainer" class="flights-grid">
+                    <div class="loading-spinner">
+                        <div class="spinner"></div>
+                        <p>Loading available flights...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Airport Management System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBookingModal()">&times;</span>
+            <h2>Book Flight</h2>
+            
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group">
+                    <label class="form-label">Number of Passengers</label>
+                    <input type="number" id="numPassengers" class="form-control" min="1" max="9" value="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Class</label>
+                    <select id="seatClass" class="form-control" required>
+                        <option value="ECONOMY">Economy</option>
+                        <option value="BUSINESS">Business</option>
+                    </select>
+                </div>
+                
+                <div id="priceBreakdown" class="price-breakdown"></div>
+                
+                <button type="submit" class="btn btn--primary btn--full-width">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/all-flights.js"></script>
+</body>
+</html>

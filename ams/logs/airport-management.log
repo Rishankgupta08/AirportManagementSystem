@@ -1,0 +1,194 @@
+2025-10-25 17:11:24 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Registration attempt for user: Rishank Gupta
+2025-10-25 17:11:24 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-25 17:11:24 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bf2bc3a
+2025-10-25 17:11:24 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-25 17:11:24 [http-bio-8080-exec-10] INFO  com.ams.util.DatabaseUtil - Database connection pool initialized successfully
+2025-10-25 17:11:25 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Registration successful for user: Rishank Gupta
+2025-10-25 17:11:30 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 17:11:30 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 17:11:34 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:11:37 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:14:43 [http-bio-8080-exec-15] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:14:44 [http-bio-8080-exec-15] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:14:50 [http-bio-8080-exec-15] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:14:53 [http-bio-8080-exec-6] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:16:28 [http-bio-8080-exec-15] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:16:43 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Searching flights from mumbai to delhi on 2025-10-25
+2025-10-25 17:16:43 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Found 0 flights matching search criteria
+2025-10-25 17:16:53 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Searching flights from mumbai to delhi on 2025-10-26
+2025-10-25 17:16:53 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Found 0 flights matching search criteria
+2025-10-25 17:16:54 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Searching flights from mumbai to delhi on 2025-10-26
+2025-10-25 17:16:54 [http-bio-8080-exec-15] INFO  com.ams.service.FlightService - Found 0 flights matching search criteria
+2025-10-25 17:17:00 [http-bio-8080-exec-15] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:25:23 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Searching flights from new delhi to mumbai on 2025-10-26
+2025-10-25 17:25:23 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Found 1 flights matching search criteria
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.BookingService - Creating booking for user Rishank Gupta on flight 1
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Flight 1 availability check: 1 seats requested, 180 available, result: true
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Retrieving flight details for ID: 1
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Successfully reserved 1 seats for flight 1
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.BookingService - Booking created successfully: BK328802
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Searching flights from new delhi to mumbai on 2025-10-26
+2025-10-25 17:25:28 [http-bio-8080-exec-17] INFO  com.ams.service.FlightService - Found 1 flights matching search criteria
+2025-10-25 17:25:35 [http-bio-8080-exec-17] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:51:06 [http-bio-8080-exec-9] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 17:51:06 [http-bio-8080-exec-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-25 17:51:06 [http-bio-8080-exec-9] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6ccea268
+2025-10-25 17:51:06 [http-bio-8080-exec-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-25 17:51:06 [http-bio-8080-exec-9] INFO  com.ams.util.DatabaseUtil - Database connection pool initialized successfully
+2025-10-25 17:51:07 [http-bio-8080-exec-9] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 17:55:45 [http-bio-8080-exec-3] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 17:55:45 [http-bio-8080-exec-3] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 17:57:27 [http-bio-8080-exec-6] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 17:57:27 [http-bio-8080-exec-6] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 17:59:05 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:59:10 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 17:59:10 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 17:59:44 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 17:59:49 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 17:59:49 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:02:39 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:02:39 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:02:41 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:02:41 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:02:44 [http-bio-8080-exec-8] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 18:02:49 [http-bio-8080-exec-8] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:02:49 [http-bio-8080-exec-8] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:02:51 [http-bio-8080-exec-8] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:02:51 [http-bio-8080-exec-8] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:03:42 [http-bio-8080-exec-8] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:03:42 [http-bio-8080-exec-8] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:03:54 [http-bio-8080-exec-8] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:03:54 [http-bio-8080-exec-8] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:04:04 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:04:04 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:07:15 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:07:15 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:13:00 [http-bio-8080-exec-7] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:13:00 [http-bio-8080-exec-7] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:13:44 [http-bio-8080-exec-6] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:13:44 [http-bio-8080-exec-6] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:15:06 [http-bio-8080-exec-2] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:15:06 [http-bio-8080-exec-2] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:15:09 [http-bio-8080-exec-2] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 18:20:16 [http-bio-8080-exec-7] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:20:16 [http-bio-8080-exec-7] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:20:27 [http-bio-8080-exec-7] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 18:20:32 [http-bio-8080-exec-7] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 18:20:33 [http-bio-8080-exec-7] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 18:20:37 [http-bio-8080-exec-7] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 21:20:58 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h20s915ms143µs100ns).
+2025-10-25 21:31:58 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m18s270ms177µs600ns).
+2025-10-25 21:36:55 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 21:36:55 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 21:37:00 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 21:37:00 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 21:39:27 [http-bio-8080-exec-6] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 21:39:27 [http-bio-8080-exec-6] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 21:58:37 [http-bio-8080-exec-9] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 21:58:37 [http-bio-8080-exec-9] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 21:59:14 [http-bio-8080-exec-3] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 21:59:14 [http-bio-8080-exec-3] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 21:59:16 [http-bio-8080-exec-3] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 21:59:20 [http-bio-8080-exec-3] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 21:59:23 [http-bio-8080-exec-6] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:05:14 [http-bio-8080-exec-8] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:05:20 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:05:20 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:05:21 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:05:45 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:05:48 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:05:48 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:05:52 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:05:52 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:05:53 [http-bio-8080-exec-4] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:06:07 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 22:06:07 [http-bio-8080-exec-10] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 22:21:37 [http-bio-8080-exec-9] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:21:38 [http-bio-8080-exec-9] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:21:41 [http-bio-8080-exec-9] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:21:44 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:21:44 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:25:06 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:25:06 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:25:29 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Searching flights from dubai to new delhi on 2025-10-27
+2025-10-25 22:25:29 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Found 0 flights matching search criteria
+2025-10-25 22:25:32 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:25:32 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:26:02 [http-bio-8080-exec-7] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:40:25 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:40:25 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:45:01 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 22:45:02 [http-bio-8080-exec-3] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:45:02 [http-bio-8080-exec-3] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:45:22 [http-bio-8080-exec-8] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:45:22 [http-bio-8080-exec-8] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:45:24 [http-bio-8080-exec-6] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:45:25 [http-bio-8080-exec-6] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 22:58:04 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 22:58:04 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-25 22:58:05 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@84b5cff
+2025-10-25 22:58:05 [http-bio-8080-exec-10] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-25 22:58:05 [http-bio-8080-exec-10] INFO  com.ams.util.DatabaseUtil - Database connection pool initialized successfully
+2025-10-25 22:58:05 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:25:26 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:25:26 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:25:27 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:25:27 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:25:28 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:25:28 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:25:29 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:25:29 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:25:29 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:25:29 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:45:07 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m46s667ms547µs200ns).
+2025-10-25 23:45:36 [http-bio-8080-exec-9] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 23:45:36 [http-bio-8080-exec-9] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 23:45:46 [http-bio-8080-exec-9] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:45:46 [http-bio-8080-exec-9] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:45:48 [http-bio-8080-exec-1] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:45:50 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:45:50 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:45:57 [http-bio-8080-exec-8] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:47:19 [http-bio-8080-exec-9] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:47:28 [http-bio-8080-exec-2] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:47:30 [http-bio-8080-exec-2] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:47:30 [http-bio-8080-exec-2] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:47:35 [http-bio-8080-exec-2] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:47:35 [http-bio-8080-exec-2] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:47:37 [http-bio-8080-exec-2] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:47:49 [http-bio-8080-exec-2] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:47:49 [http-bio-8080-exec-2] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:47:50 [http-bio-8080-exec-9] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:47:50 [http-bio-8080-exec-9] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:47:54 [http-bio-8080-exec-2] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:49:33 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:49:49 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:49:51 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:49:56 [http-bio-8080-exec-5] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:49:59 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:49:59 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:50:01 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:50:04 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:50:04 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:50:05 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:50:11 [http-bio-8080-exec-10] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:50:11 [http-bio-8080-exec-10] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:50:54 [http-bio-8080-exec-10] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:54:26 [http-bio-8080-exec-3] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
+2025-10-25 23:55:00 [http-bio-8080-exec-1] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:55:00 [http-bio-8080-exec-1] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:58:20 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Searching flights from new delhi to mumbai on 2025-10-26
+2025-10-25 23:58:20 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Found 1 flights matching search criteria
+2025-10-25 23:58:28 [http-bio-8080-exec-5] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:58:28 [http-bio-8080-exec-5] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:58:30 [http-bio-8080-exec-9] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:58:30 [http-bio-8080-exec-9] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:58:47 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:58:47 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:59:31 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Searching flights from new delhi to mumbai on 2025-10-26
+2025-10-25 23:59:31 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Found 1 flights matching search criteria
+2025-10-25 23:59:44 [http-bio-8080-exec-4] INFO  com.ams.service.AuthService - Authentication attempt for user: Rishank Gupta
+2025-10-25 23:59:44 [http-bio-8080-exec-4] INFO  com.ams.service.AuthService - Authentication successful for user: Rishank Gupta
+2025-10-25 23:59:53 [http-bio-8080-exec-4] INFO  com.ams.service.FlightService - Retrieving all flights
+2025-10-25 23:59:53 [http-bio-8080-exec-4] INFO  com.ams.controller.FlightController - Retrieved all flights: 4 results
+2025-10-25 23:59:58 [http-bio-8080-exec-4] INFO  com.ams.service.BookingService - Retrieving bookings for user ID: 2
